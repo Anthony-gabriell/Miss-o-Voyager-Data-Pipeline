@@ -1,0 +1,32 @@
+# Pipeline de Limpeza e Tratamento de Dados (Python & Pandas)
+
+Este projeto é um script automatizado em Python que realiza a ingestão, o diagnóstico, a limpeza e a transformação de um arquivo de dados bruto (`.csv`), exportando relatórios tratados em múltiplos formatos.
+
+---
+
+## 🛠️ O que o Pipeline Faz
+
+O script `pipeline.py` processa os dados seguindo as seguintes etapas:
+
+1. **Diagnóstico Inicial:** Identifica valores nulos, linhas duplicadas e gera estatísticas descritivas.
+2. **Limpeza de Dados:**
+   * Remove registros duplicados.
+   * Trata valores nulos preenchendo-os com a mediana da coluna.
+   * Filtra e remove inconsistências/outliers (valores negativos ou fora do limite esperado).
+   * Padroniza colunas de texto (remoção de espaços extras e conversão para minúsculas).
+3. **Transformação:** Cria novas colunas calculadas (conversão de unidades e flags de status) e gera tabelas agrupadas por categorias.
+4. **Exportação:** Salva o resultado final limpo em `.csv` e gera relatórios em `.html` e `.xlsx` (Excel).
+
+---
+
+## 📁 Estrutura do Projeto
+
+```text
+voyager_pipeline/
+├── dados/
+│   ├── voyager_raw.csv       ← Arquivo bruto original
+│   └── voyager_limpo.csv     ← Arquivo final tratado
+├── relatorio/
+│   ├── relatorio.html        ← Tabela HTML para visualização rápida
+│   └── relatorio.xlsx        ← Relatório em Excel
+└── pipeline.py               ← Script principal de automação

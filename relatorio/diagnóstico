@@ -1,0 +1,15 @@
+arquivo possui 38 linhas e 8 colunas
+das 8 colunas apenas 1 possui 4 valores nulos "temperatura_celsius"
+dia                    0
+astronauta             0
+temperatura_celsius    4
+oxigenio_percentual    0
+velocidade_kmh         0
+distancia_terra_km     0
+status_sistema         0
+consumo_energia_kw     0
+dtype: int64
+
+aplicado o df.drop_duplicates sobram [30 rows x 8 columns] ou seja sao 8 linhas duplicadas
+
+não foi preciso padronizar status_sistema, toas as linhas ja estavam lowercase

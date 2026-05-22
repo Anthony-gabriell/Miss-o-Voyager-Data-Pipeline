@@ -1,0 +1,23 @@
+# Ambiente Virtual (Já configurado, mas bom garantir)
+.venv/
+venv/
+ENV/
+
+# Caches do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos temporários e de configuração do PyCharm / IDEs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Arquivos gerados pelo sistema operacional
+.DS_Store
+Thumbs.db
